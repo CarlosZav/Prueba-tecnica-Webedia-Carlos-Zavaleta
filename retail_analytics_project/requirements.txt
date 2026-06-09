@@ -1,0 +1,6 @@
+pandas
+numpy
+openpyxl
+plotly
+nbformat>=4.2.0
+ipykernel
